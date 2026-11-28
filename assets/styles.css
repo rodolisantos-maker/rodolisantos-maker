@@ -110,6 +110,16 @@ h1 {
 
 .nowrap { white-space: nowrap; }
 
+.learning {
+  margin: 0.9rem 0 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+.learning strong {
+  color: #122026;
+  font-weight: 650;
+}
+
 .meta a {
   color: var(--accent);
   font-weight: 650;
