@@ -103,7 +103,5 @@ Analista de sistemas de mediação de telecom e OSS/BSS em Londrina, Paraná, ab
 ## CV
 
 - [Web CV](https://rodolisantos-maker.github.io/rodolisantos-maker/)
-- [General CV (PDF)](assets/cv/Rodrigo_Oliveira_dos_Santos_CV.pdf)
-- [Software Support Engineer CV (PDF)](assets/cv/Rodrigo_Oliveira_dos_Santos_CV_Software_Support_Engineer.pdf)
-- [Leadership CV (PDF)](assets/cv/Rodrigo_Oliveira_dos_Santos_CV_Leadership_EN.pdf)
-- [CV de Liderança (PDF em português)](assets/cv/Rodrigo_Oliveira_dos_Santos_CV_Lideranca_PT.pdf)
+- [CV (English, PDF)](assets/cv/Rodrigo_Oliveira_dos_Santos_CV.pdf)
+- [CV (Português, PDF)](assets/cv/Rodrigo_Oliveira_dos_Santos_CV_Lideranca_PT.pdf)
